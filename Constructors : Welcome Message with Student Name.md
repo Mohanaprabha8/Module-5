@@ -25,7 +25,8 @@ s.show()
 ```
 
 ## Output
-<img width="393" height="107" alt="Screenshot 2026-12-10 205101" src="https://github.com/user-attachments/assets/6c70f7c6-e970-40a2-89ec-3e789f83c977" />
+<img width="385" height="148" alt="Screenshot 2026-12-10 205214" src="https://github.com/user-attachments/assets/bada1f0c-15cd-4e07-9cc6-85d0117f5031" />
+
 
 ## Result
 Thus, the Python program demonstrating a default constructor in the Student class was executed successfully and the output was verified.
